@@ -1,3 +1,4 @@
 task: Run maven build #Run tests
-  -name: Run tests 
+Steps:
+  - name: Run tests 
   run: mvn clean test 
